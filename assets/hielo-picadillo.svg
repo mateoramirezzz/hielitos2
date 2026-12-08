@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" fill="none">
+  <defs>
+    <linearGradient id="plastic" x1="70" x2="286" y1="70" y2="420" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity=".86"/><stop offset=".5" stop-color="#d9f4ff" stop-opacity=".53"/><stop offset="1" stop-color="#9fcfea" stop-opacity=".7"/></linearGradient>
+    <linearGradient id="ice" x1="112" x2="251" y1="150" y2="346" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".6" stop-color="#bfe7fa"/><stop offset="1" stop-color="#77bce5"/></linearGradient>
+    <linearGradient id="label" x1="110" x2="249" y1="246" y2="328" gradientUnits="userSpaceOnUse"><stop stop-color="#0b3765"/><stop offset="1" stop-color="#1263b5"/></linearGradient>
+  </defs>
+  <ellipse cx="181" cy="438" fill="#153d60" opacity=".14" rx="104" ry="17"/>
+  <path fill="#d9f4ff" d="M140 47c-6-14 3-29 17-28l45 2c13 1 19 14 12 26l-15 25h-45l-14-25Z"/>
+  <path fill="#8bc8e8" d="m140 47 15 13 3-15 18 17 15-17 11 14 12-12 5 5-15 27h-45l-19-32Z" opacity=".75"/>
+  <path fill="url(#plastic)" stroke="#fff" stroke-opacity=".95" stroke-width="4" d="M112 70c20 8 42 13 67 13 24 0 47-5 69-13l30 43-12 291c-1 14-12 24-26 24H121c-14 0-25-10-26-24l-12-291 29-43Z"/>
+  <path stroke="#fff" stroke-opacity=".8" stroke-width="3" d="M113 83c-4 78 7 162 12 246 2 38 3 68 8 90m111-335c-12 55-16 114-14 166 1 64 13 124 19 169"/>
+  <g fill="url(#ice)" stroke="#fff" stroke-opacity=".82" stroke-width="2">
+    <path d="m117 152 23-20 23 9-5 28-23 18-20-10 2-25Z"/><path d="m170 126 21-17 22 13-7 27-25 11-16-13 5-21Z"/>
+    <path d="m220 149 22-17 24 11-2 28-25 16-21-14 2-24Z"/><path d="m142 191 20-18 23 11 1 25-24 17-23-12 3-23Z"/>
+    <path d="m192 183 24-17 23 14-4 25-22 16-24-11 3-27Z"/><path d="m113 237 24-19 20 12-2 25-25 15-20-12 3-21Z"/>
+    <path d="m164 233 20-21 24 10-1 28-24 14-22-12 3-19Z"/><path d="m217 228 24-15 22 15-6 26-23 13-20-16 3-23Z"/>
+    <path d="m130 281 24-17 23 12-4 27-25 14-21-13 3-23Z"/><path d="m181 277 22-17 24 13-2 25-24 15-22-13 2-23Z"/>
+    <path d="m229 278 20-16 20 16-5 24-23 13-18-15 6-22Z"/><path d="m151 322 22-19 22 12-3 27-24 14-20-13 3-21Z"/>
+    <path d="m202 323 21-20 24 12-3 27-25 13-20-13 3-19Z"/>
+  </g>
+  <g fill="#fff" fill-opacity=".7">
+    <path d="m122 154 16-14-3 15-17 13 4-14Zm55-24 15-12-3 15-18 12 6-15Zm49 23 15-12-2 16-18 11 5-15Zm-72 49 15-13-2 16-19 12 6-15Zm51-7 17-12-4 15-17 11 4-14Zm-80 54 16-13-3 15-18 12 5-14Zm54-5 16-14-2 16-18 11 4-13Zm55-8 16-11-4 15-18 9 6-13Zm-79 54 16-12-3 16-19 10 6-14Zm53-5 15-11-3 14-18 12 6-15Zm49 3 14-10-4 15-16 9 6-14Zm-80 47 14-12-2 15-17 11 5-14Zm51 2 15-14-3 16-17 10 5-12Z"/>
+  </g>
+  <path fill="url(#label)" d="M108 246h144v78H108z"/>
+  <path stroke="#9fe5ff" stroke-width="2" d="M119 257h122v55H119z"/>
+  <path fill="#fff" d="M148 273h66v6h-66zm-16 13h98v4h-98zm18 12h62v4h-62z"/>
+  <text x="180" y="270" fill="#a9e3ff" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="2" text-anchor="middle">PICADILLO</text>
+</svg>
